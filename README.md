@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Rashesh.
 
-<!--
-**rasheshshrestha/rasheshshrestha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Economics researcher
+- Interested in labor markets, development, and policy
+- Learning Python and NLP
+- Learning Japanese
 
-Here are some ideas to get you started:
+## Experience
+- Policy analysis and reporting 
+- Academic research and publishing
+- Research project management
+- Engagement with policymakers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Python
+- Data Analysis
+- Econometrics
+
+## Contact
+- Email: rashesh.shrestha at gmail
